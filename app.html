@@ -39,8 +39,8 @@
   --lime:#d6f25a; --lime-ink:#d6f25a; --lime-soft:#2a3314; --lav:#2a2850; --lav-ink:#c9c5ff;
   --bad:#ff8a75; --bad-soft:#3a1f1b; color-scheme:dark}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font:500 16px/1.55 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 60px}
-.wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+body{background:var(--bg);color:var(--ink);font:500 16px/1.55 var(--body);margin:0}
+.wrap{max-width:var(--page,1240px);margin:0 auto;padding:28px 20px 60px;display:flex;flex-direction:column;gap:18px}
 h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:-.01em}
 h1{font-size:28px;font-weight:800}
 .top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
@@ -149,11 +149,12 @@ a{color:var(--lav-ink);font-weight:700}
 @media(max-width:640px){.mviews{grid-template-columns:1fr}.msteps{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.mviews .air,.mviews .vz{animation:none}}
 </style>
+<link rel="stylesheet" href="layout.css?v=1">
 </head>
 <body>
+<nav><div class="container"><a class="logo" href="index.html"><img src="img/logo-icon.svg" alt="" width="32" height="32">Accent Coach</a><div class="nl"><a href="level-test.html">Level test</a><a href="path.html">12-week plan</a><a href="words.html">Words</a><a href="phrases.html">Phrases</a><a href="listen.html">Listening</a><a href="grammar.html">Grammar</a><a href="abc.html">ABC</a><a href="reading.html">Reading</a><a href="speak.html">Speaking</a><a href="app.html" class="on">Pronunciation</a></div><a class="navcta" href="path.html">Open my plan →</a><button class="burger" type="button" aria-label="Open menu" aria-expanded="false" onclick="var n=this.closest('nav');this.setAttribute('aria-expanded',n.classList.toggle('open'))"><i></i><i></i><i></i></button></div><div class="mmenu"><div class="container"><a href="level-test.html">Level test</a><a href="path.html">12-week plan</a><a href="words.html">Words</a><a href="phrases.html">Phrases</a><a href="listen.html">Listening</a><a href="grammar.html">Grammar</a><a href="abc.html">ABC</a><a href="reading.html">Reading</a><a href="speak.html">Speaking</a><a href="app.html" class="on">Pronunciation</a><a href="learn.html">All learning tools</a><a href="leaderboard.html">Leaderboard</a></div></div></nav>
 
 <div class="wrap">
-  <a href="index.html" style="display:inline-flex;align-items:center;gap:8px;font:700 14px var(--body);color:var(--muted);text-decoration:none"><img src="img/logo-icon.svg" alt="" width="26" height="26">← Accent Coach home</a>
   <div id="acct" class="acct" hidden></div>
   <div class="top">
     <div><h1>30-day pronunciation course</h1><p>Pick a day → do the 6 steps one by one → press "Finish Day".</p></div>
@@ -167,6 +168,7 @@ a{color:var(--lav-ink);font-weight:700}
   <p class="small">Press ▶ to hear the model voice (an AI clone of Mamun's voice). Words without ▶ will get audio soon. Your progress is saved in this browser; sign in with Google to sync it across devices.</p>
 </div>
 
+<footer class="sitefoot"><div class="container"><span>© 2026 Accent Coach · Free English learning · Made by <a href="https://devmamun.com" target="_blank" rel="noopener">Dev Mamun</a></span><div class="fl"><a href="index.html">Home</a><a href="learn.html">All tools</a><a href="level-test.html">English level test</a><a href="path.html">12-week plan</a><a href="words.html">2800 common words</a><a href="phrases.html">Everyday phrases</a><a href="listen.html">Listening practice</a><a href="grammar.html">Grammar lessons</a><a href="abc.html">ABC &amp; phonics</a><a href="reading.html">Reading practice</a><a href="speak.html">Speaking &amp; writing</a><a href="app.html">Pronunciation course</a></div></div></footer>
 <script src="mouth.js?v=4"></script>
 <script>
 const S={
