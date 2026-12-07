@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="icon" href="img/logo-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/logo-icon-512.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Say It in English: Speaking Practice for Bangla Speakers (Free) | Accent Coach</title>
+<meta name="description" content="Free English speaking practice for Bangla speakers: see a sentence in Bangla, say it out loud in English before the timer ends, then hear the right version.">
+<link rel="canonical" href="https://accent-coach.devmamun.com/translate.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accent Coach">
+<meta property="og:url" content="https://accent-coach.devmamun.com/translate.html">
+<meta property="og:title" content="Say It in English: Speaking Practice for Bangla Speakers (Free) | Accent Coach">
+<meta property="og:description" content="Free English speaking practice for Bangla speakers: see a sentence in Bangla, say it out loud in English before the timer ends, then hear the right version.">
+<meta property="og:image" content="https://accent-coach.devmamun.com/img/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Say It in English: Speaking Practice for Bangla Speakers (Free) | Accent Coach">
+<meta name="twitter:description" content="Free English speaking practice for Bangla speakers: see a sentence in Bangla, say it out loud in English before the timer ends, then hear the right version.">
+<meta name="twitter:image" content="https://accent-coach.devmamun.com/img/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="learn.css?v=2">
+<style>
+.tabs{display:flex;gap:8px;margin:20px 0 6px;flex-wrap:wrap}
+.tabs button{font:700 15px var(--body);padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs button small{font-weight:600;opacity:.7;margin-left:4px}
+.opts2{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin:12px 0 18px;color:var(--muted);font:600 15px var(--body)}
+.opts2 select{font:600 15px var(--body);padding:6px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.sh{padding:28px}
+.shtop{display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--muted);font:700 14px var(--body);letter-spacing:.04em;text-transform:uppercase}
+.dots{display:flex;gap:5px;flex-wrap:wrap}.dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}.dots i.ok{background:#9fbf1f}.dots i.cur{background:var(--ink)}
+.bnq{font:400 clamp(26px,3.4vw,36px)/1.45 var(--bnf);margin:22px 0 4px}
+.timer{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin:14px 0 4px}.timer i{display:block;height:100%;width:100%;background:#9fbf1f;transform-origin:left}
+.hint{color:var(--muted);font:600 15px var(--body);min-height:22px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.row .btn{font:700 16px var(--body);padding:12px 18px}
+.btn.lime{background:var(--lime);color:#16171a;border-color:var(--lime)}
+.ans{display:none;margin-top:20px;border-radius:18px;background:var(--bg);padding:18px 20px}
+.ans.on{display:block}
+.ans .lab{font:700 13px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ans .en{font:700 clamp(22px,2.8vw,30px)/1.35 var(--display);margin:6px 0 10px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.ans .w{border-radius:6px;padding:0 2px}.ans .w.ok{background:var(--lime-soft)}.ans .w.no{background:#fde3df;color:#9b2a17}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ans .w.no{background:#4a2420;color:#ffb3a6}}
+.you{color:var(--muted);font:600 15px var(--body);margin-top:4px}
+.note2{color:var(--muted);font-size:14px;margin-top:8px}
+.rate{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.rate .btn{justify-content:center;font:700 16px var(--body);padding:13px}
+.how{margin-top:22px}.how h2{font:800 22px var(--display);margin-bottom:10px}
+.how ol{margin:0 0 0 20px;display:grid;gap:6px;color:var(--muted)}.how b{color:var(--ink)}
+@media(max-width:600px){.sh{padding:20px}.rate{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="chrome.css?v=5">
+<link rel="stylesheet" href="layout.css?v=1">
+</head>
+<body>
+<nav><div class="container"><a class="logo" href="index.html"><img src="img/logo-icon.svg" alt="" width="32" height="32">Accent Coach</a><div class="nl"><a href="level-test.html">Level test</a><a href="path.html">12-week plan</a><a href="words.html">Words</a><a href="phrases.html">Phrases</a><a href="listen.html">Listening</a><a href="grammar.html">Grammar</a><a href="abc.html">ABC</a><a href="reading.html">Reading</a><a href="speak.html">Speaking</a><a href="app.html">Pronunciation</a></div><a class="navcta" href="path.html">Open my plan →</a><button class="burger" type="button" aria-label="Open menu" aria-expanded="false" onclick="var n=this.closest('nav');this.setAttribute('aria-expanded',n.classList.toggle('open'))"><i></i><i></i><i></i></button></div><div class="mmenu"><div class="container"><a href="level-test.html">Level test</a><a href="path.html">12-week plan</a><a href="words.html">Words</a><a href="phrases.html">Phrases</a><a href="listen.html">Listening</a><a href="grammar.html">Grammar</a><a href="abc.html">ABC</a><a href="reading.html">Reading</a><a href="speak.html">Speaking</a><a href="shadow.html">Shadowing</a><a href="translate.html">Say it in English</a><a href="answers.html">Quick answers</a><a href="app.html">Pronunciation</a><a href="learn.html">All learning tools</a><a href="leaderboard.html">Leaderboard</a></div></div></nav>
+<main><div class="container"><div class="wrap">
+<div class="card hero">
+<div class="herotop"><span class="pos">Speak fast</span><button class="bnsw"></button></div>
+<h1>Say it <mark>in English</mark></h1>
+<p>See a sentence in Bangla, say it out loud in English before the timer ends, then hear the right version. This trains you to make English sentences quickly, without stopping to translate in your head.</p>
+<p class="bnx">বাংলা বাক্য দেখবেন, টাইমার শেষ হওয়ার আগেই মুখে ইংরেজিতে বলবেন, তারপর সঠিক ইংরেজি শুনবেন। এতে মাথায় অনুবাদ না করে দ্রুত ইংরেজি বাক্য বানানোর অভ্যাস হয়।</p>
+<div class="stats"><div><b id="sToday">0 / 15</b><span>today</span></div><div><b id="sStreak">0</b><span>day streak</span></div><div><b id="sHard">0</b><span>to practise again</span></div></div>
+<div class="bigbar"><i id="bar"></i></div></div>
+<div class="tabs" id="tabs"></div>
+<div class="opts2"><label>Thinking time <select id="secs"><option value="5">5 seconds</option><option value="8" selected>8 seconds</option><option value="12">12 seconds</option><option value="0">No timer</option></select></label></div>
+<div id="out"></div>
+</div></div></main>
+<footer class="sitefoot"><div class="container"><span>© 2026 Accent Coach · Free English learning · Made by <a href="https://devmamun.com" target="_blank" rel="noopener">Dev Mamun</a></span><div class="fl"><a href="index.html">Home</a><a href="learn.html">All tools</a><a href="level-test.html">English level test</a><a href="path.html">12-week plan</a><a href="words.html">2800 common words</a><a href="phrases.html">Everyday phrases</a><a href="listen.html">Listening practice</a><a href="grammar.html">Grammar lessons</a><a href="abc.html">ABC &amp; phonics</a><a href="reading.html">Reading practice</a><a href="speak.html">Speaking &amp; writing</a><a href="shadow.html">Shadowing practice</a><a href="translate.html">Say it in English</a><a href="answers.html">Quick answers</a><a href="app.html">Pronunciation course</a></div></div></footer>
+<script src="kit.js?v=2"></script>
+<script>
+(function(){
+
+var KEY="ac-say",S={pos:{},days:{},hard:[],pool:"phr"};
+try{var o=JSON.parse(localStorage.getItem(KEY)||"{}");if(o&&o.days){S=o;S.pos=S.pos||{};S.hard=S.hard||[]}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function dkey(d){d=d||new Date();return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+function today(){return S.days[dkey()]||0}
+function streak(){var n=0,d=new Date();if(!S.days[dkey(d)])d.setDate(d.getDate()-1);while(S.days[dkey(d)]){n++;d.setDate(d.getDate()-1)}return n}
+if(S.secs)document.getElementById("secs").value=S.secs;
+document.getElementById("secs").onchange=function(){S.secs=this.value;save()};
+var POOLS={phr:{t:"Short phrases",items:[]},s1:{t:"Sentences · Set 1",items:[]},s2:{t:"Sentences · Set 2",items:[]},hard:{t:"Practise again",items:[]}};
+var ALL={},PV={},SV={},audio=new Audio(),timerT=null,busy=false;
+var REC=window.SpeechRecognition||window.webkitSpeechRecognition;
+function j(u){return fetch(u).then(function(r){return r.ok?r.json():[]}).catch(function(){return []})}
+var files=[];for(var i=1;i<=28;i++)files.push(j("words/w"+("00"+i).slice(-3)+".json"));
+Promise.all([j("data/phrases.json"),j("audio/phr/index.json"),j("audio/sent/index.json")].concat(files)).then(function(r){
+  r[1].forEach(function(f){PV[f.replace(".mp3","")]=f});r[2].forEach(function(f){SV[parseInt(f,10)]=f});
+  r[0].forEach(function(c){if(c.k==="idioms")return;(c.items||[]).forEach(function(it){if(!it.bn)return;var x={id:it.id,en:it.en,bn:it.bn,src:PV[it.id]?"audio/phr/"+PV[it.id]:""};ALL[x.id]=x;POOLS.phr.items.push(x)})});
+  r.slice(3).forEach(function(arr){arr.forEach(function(w){if(!w.ex||!w.exbn)return;var x={id:"s"+w.n,en:w.ex,bn:w.exbn,src:SV[w.n]?"audio/sent/"+SV[w.n]:""};ALL[x.id]=x;(w.n<=1000?POOLS.s1:POOLS.s2).items.push(x)})});
+  hardPool();if(!POOLS[S.pool]||!POOLS[S.pool].items.length)S.pool="phr";tabs();draw()});
+function hardPool(){POOLS.hard.items=S.hard.map(function(id){return ALL[id]}).filter(Boolean)}
+function tabs(){var h="";Object.keys(POOLS).forEach(function(k){var P=POOLS[k];if(k==="hard"&&!P.items.length)return;h+='<button data-k="'+k+'" class="'+(k===S.pool?"on":"")+'">'+P.t+'<small>'+P.items.length+'</small></button>'});
+  var t=document.getElementById("tabs");t.innerHTML=h;t.querySelectorAll("button").forEach(function(b){b.onclick=function(){S.pool=b.dataset.k;save();tabs();draw()}})}
+function stats(){var t=today();document.getElementById("sToday").textContent=Math.min(t,15)+" / 15"+(t>15?" +"+(t-15):"");document.getElementById("sStreak").textContent=streak();document.getElementById("sHard").textContent=S.hard.length;document.getElementById("bar").style.width=Math.min(100,t/15*100)+"%"}
+function norm(t){return String(t).toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9' ]/g," ").replace(/\s+/g," ").trim()}
+function exp(w){var m={"can't":"can not","won't":"will not","i'm":"i am","let's":"let us"};if(m[w])return m[w].split(" ");return w.replace(/n't$/," not").replace(/'re$/," are").replace(/'m$/," am").replace(/'ve$/," have").replace(/'ll$/," will").replace(/'d$/," would").replace(/'s$/," is").split(" ")}
+function hasW(set,w){if(set[w])return true;if(w.indexOf("'")<0)return false;return exp(w).every(function(x){return set[x]})}
+function playIt(it){AC.stop&&AC.stop();if(it.src){audio.src=it.src;audio.play().catch(function(){})}else AC.say(it.en)}
+function item(){var P=POOLS[S.pool];if(!P.items.length)return null;return P.items[(S.pos[S.pool]||0)%P.items.length]}
+
+function draw(){stats();clearTimeout(timerT);busy=false;var out=document.getElementById("out"),P=POOLS[S.pool];
+  if(!P||!P.items.length){out.innerHTML='<div class="card done"><div class="em">⏳</div><h2>Loading…</h2></div>';return}
+  var it=item(),t=today(),secs=parseInt(document.getElementById("secs").value,10),n=t%15,dots="";
+  for(var i=0;i<15;i++)dots+='<i class="'+(i<n?"ok":i===n?"cur":"")+'"></i>';
+  out.innerHTML='<div class="card sh"><div class="shtop"><span>'+P.t+'</span><span class="dots">'+dots+'</span></div>'+
+   '<div class="bnq">'+AC.esc(it.bn)+'</div>'+(secs?'<div class="timer"><i id="tm"></i></div>':'')+
+   '<div class="hint" id="hint">'+(REC?"Press the mic and say it in English.":"Say it out loud in English, then show the answer.")+'</div>'+
+   '<div class="row">'+(REC?'<button class="btn lime" id="bR">🎙 Say it in English</button>':'')+'<button class="btn" id="bA">Show the answer</button></div>'+
+   '<div class="ans" id="ans"><div class="lab">In English</div><div class="en"><span id="en"></span><button class="play" id="bP" aria-label="Play">▶</button></div><div class="you" id="you"></div><div class="note2">Your sentence can be right even if it uses different words. Compare the meaning, then copy the model.</div>'+
+   '<div class="rate"><button class="btn" id="bBad">🔁 Practise this again</button><button class="btn pri" id="bOk">✅ I said it, next</button></div></div></div>'+how();
+  if(secs){var tm=document.getElementById("tm");tm.style.transition="none";tm.style.transform="scaleX(1)";requestAnimationFrame(function(){requestAnimationFrame(function(){tm.style.transition="transform "+secs+"s linear";tm.style.transform="scaleX(0)"})});
+    timerT=setTimeout(function(){if(!busy&&!document.getElementById("ans").classList.contains("on")){document.getElementById("hint").textContent="⏰ Time! Here is one way to say it.";show(it,null)}},secs*1000)}
+  document.getElementById("bA").onclick=function(){show(it,null)};
+  if(REC)document.getElementById("bR").onclick=function(){record(it,this)};
+  document.getElementById("bP").onclick=function(){playIt(it)};
+  document.getElementById("bOk").onclick=function(){next(it,true)};
+  document.getElementById("bBad").onclick=function(){next(it,false)};
+  AC.wireBn&&AC.wireBn();
+}
+function show(it,heard){clearTimeout(timerT);var tm=document.getElementById("tm");if(tm){tm.style.transition="none";tm.style.transform="scaleX(0)"}
+  var ws=it.en.split(/\s+/),set={};if(heard)norm(heard).split(" ").forEach(function(w){set[w]=1;if(w.indexOf("'")>=0)exp(w).forEach(function(x){set[x]=1})});
+  var good=0,tot=0;document.getElementById("en").innerHTML=ws.map(function(w){var nw=norm(w);if(!nw||!heard)return '<span class="w">'+AC.esc(w)+'</span>';tot++;var ok=hasW(set,nw);if(ok)good++;return '<span class="w '+(ok?"ok":"no")+'">'+AC.esc(w)+'</span>'}).join(" ");
+  if(heard){var pct=Math.round(100*good/Math.max(1,tot));document.getElementById("you").innerHTML='You said: “'+AC.esc(heard)+'” · <b>'+pct+'% match</b>'+(pct>=80?" ✅":"");}
+  else document.getElementById("you").textContent="";
+  document.getElementById("ans").classList.add("on");playIt(it)}
+function next(it,ok){var i=S.hard.indexOf(it.id);if(ok){if(S.pool==="hard"&&i>=0)S.hard.splice(i,1)}else if(i<0)S.hard.push(it.id);
+  if(S.pool!=="hard"||!ok)S.pos[S.pool]=(S.pos[S.pool]||0)+1;
+  S.days[dkey()]=today()+1;save();hardPool();if(S.pool==="hard"&&!POOLS.hard.items.length)S.pool="phr";tabs();draw();
+  window.scrollTo({top:document.getElementById("tabs").offsetTop-90,behavior:"smooth"})}
+function record(it,btn){busy=true;clearTimeout(timerT);var tm=document.getElementById("tm");if(tm){var c=getComputedStyle(tm).transform;tm.style.transition="none";tm.style.transform=c}
+  var r=new REC(),heard=[],done=false;r.lang="en-US";r.maxAlternatives=5;r.interimResults=false;
+  btn.disabled=true;btn.textContent="🔴 Speak now…";document.getElementById("hint").textContent="Listening…";
+  function fin(){if(done)return;done=true;try{r.stop()}catch(e){}btn.disabled=false;btn.textContent="🎙 Try again";
+    if(!heard.length){document.getElementById("hint").textContent="🤔 We didn't hear anything. Try again, a little louder.";busy=false;return}
+    var best=heard[0],bs=-1,tw=norm(it.en).split(" ");heard.forEach(function(h){var set={};norm(h).split(" ").forEach(function(w){set[w]=1});var s=tw.filter(function(w){return hasW(set,w)}).length;if(s>bs){bs=s;best=h}});
+    document.getElementById("hint").textContent="";show(it,best)}
+  r.onresult=function(e){for(var i=0;i<e.results[0].length;i++)heard.push(e.results[0][i].transcript)};r.onend=fin;r.onerror=function(e){if(e.error==="not-allowed"){document.getElementById("hint").textContent="Microphone permission was not given.";done=true;btn.disabled=false;btn.textContent="🎙 Say it in English";busy=false}else fin()};
+  try{r.start()}catch(e){fin()}setTimeout(fin,12000)}
+function how(){return '<div class="card how sh"><h2>How to use it</h2><ol>'+
+ '<li><b>Speak before you feel ready.</b> A half-right sentence said fast is better than a perfect one said too late.</li>'+
+ '<li><b>Keep it simple.</b> If you don\'t know a word, say it another way. Fluent speakers do this all the time.</li>'+
+ '<li><b>Copy the model.</b> After the answer plays, say the English version once more, out loud.</li>'+
+ '<li><b>Mark the hard ones.</b> “Practise this again” saves them in a list. Clear that list a few days later.</li></ol>'+
+ '<p class="bnx" style="margin-top:10px">তৈরি মনে না হলেও বলে ফেলুন। শব্দ না জানলে অন্যভাবে বলুন। উত্তর শোনার পর আরেকবার জোরে বলুন। কঠিনগুলো "Practise this again" দিয়ে রেখে পরে আবার করুন।</p></div>'}
+
+AC.wireBn&&AC.wireBn();})();
+</script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3a257cc30220492386dc6646cdfd8b75"}'></script>
+</body></html>
